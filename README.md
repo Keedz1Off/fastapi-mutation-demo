@@ -2,7 +2,9 @@
 
 Stefan Somin's controlled test of a security regression suite.
 
-The same ten tests ran on a baseline application and a version with five deliberately inserted faults. The baseline passed all ten tests. The suite detected all five faults in the modified version.
+**My work.** I ran the same ten regression tests on a baseline application and a copy with five deliberately seeded faults.
+
+**Recorded result.** Ten tests passed on the baseline. The suite detected all five faults in the modified copy.
 
 ```mermaid
 flowchart LR
