@@ -8,10 +8,16 @@ I ran the same ten regression tests on a baseline application and a version with
 
 ```mermaid
 flowchart LR
-    Tests["Same ten regression tests"] --> Baseline["Baseline"]
-    Tests --> Seeded["Five seeded faults"]
+    Checks(["Same ten regression tests"]) --- Baseline["Baseline app"]
+    Checks --- Seeded["App with five seeded faults"]
     Baseline --> Pass["Ten tests pass"]
     Seeded --> Detected["All five faults detected"]
+    class Checks boundary
+    class Baseline normal
+    class Seeded denied
+    classDef boundary fill:#e0e7ff,stroke:#4f46e5,color:#111827,stroke-width:2px
+    classDef normal fill:#dcfce7,stroke:#15803d,color:#14532d,stroke-width:2px
+    classDef denied fill:#fce7f3,stroke:#be185d,color:#831843,stroke-width:2px
 ```
 
 ## Result
